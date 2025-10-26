@@ -1,0 +1,39 @@
+{
+  "BigQuery Schema": [
+  {
+    "name": "order_id",
+    "type": "STRING"
+  },
+
+  {
+    "name": "customer_name", 
+    "type": "STRING"
+  },
+
+  {
+    "name": "product", 
+    "type": "STRING"
+  },
+
+  {
+    "name": "quantity", 
+    "type": "INTEGER"
+  },
+
+  {
+    "name": "price", 
+    "type": "FLOAT"
+  },
+
+  {
+    "name": "order_date", 
+    "type": "DATE"
+  },
+  
+  {
+    "name": "total_amount",
+    "type": "FLOAT"
+  }
+]
+
+}
